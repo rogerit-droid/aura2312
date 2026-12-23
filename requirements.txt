@@ -1,0 +1,16 @@
+# Core runtime (required, permissive BSD/Apache/MIT licenses)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+numpy>=1.26
+scipy>=1.11
+soundfile>=0.12
+pydantic>=2.6
+
+# Optional: AI stem separation via Demucs (Apache-2.0). Install manually if desired:
+# torch>=2.1
+# demucs>=4.0
+
+# Optional: faster/advanced F0 backends (MIT/ISC/BSD). YIN local CPU works without them:
+# librosa>=0.10
+# torch>=2.1

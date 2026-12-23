@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "name": "aurasonic-free-studio-v3",
+  "buildCommand": "cd web && npm install && npm run build",
+  "outputDirectory": "web/dist",
+  "framework": "vite",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}

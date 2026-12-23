@@ -1,0 +1,10 @@
+node_modules
+web/node_modules
+data
+__pycache__
+*.pyc
+_t.py
+_tmp.py
+_tmp2.py
+e2e_report.txt
+.vercel
